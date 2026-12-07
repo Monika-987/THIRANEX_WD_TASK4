@@ -1,0 +1,35 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: lightblue;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    width: 350px;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+input {
+    padding: 10px;
+    width: 180px;
+}
+
+button {
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#weather {
+    margin-top: 25px;
+}
+
+#error {
+    color: red;
+}
